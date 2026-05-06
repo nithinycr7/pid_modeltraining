@@ -134,12 +134,10 @@ YOLO('yolov8m.pt').train(data='configs/pid.yaml', epochs=100, imgsz=1280, batch=
 - [x] Sample rendering with white background
 - [x] Lock Tier-1 taxonomy
 - [x] Auto-label bootstrap from SVG text (Notebook 02 + `scripts/auto_label.py`)
-  - Instrument bubbles via ISA function-code matching, paired with the
-    loop-number text directly below.
-  - Equipment via short, well-formed equipment tags
-    (`P-415`, `1011-VES-5003`).
-  - Valves not yet auto-labeled — left to the human reviewer.
-- [ ] Full-corpus rasterization (Notebook 03)
+  - 21,265 instrument bubbles, 99 vessels, 36 pumps across 699 sheets.
+- [x] YOLO dataset builder (`scripts/make_yolo_dataset.py`)
+  - Splits train/val, writes `dataset.yaml`, instrument-only by default.
+- [x] Colab training notebook (`notebooks/04_train_yolo_colab.ipynb`)
+- [ ] Run first training pass on Colab
 - [ ] Human cleanup of ~50 seed sheets in Label Studio
-- [ ] First YOLO training run on Colab (Notebook 04)
-- [ ] Active-learning loop
+- [ ] Active-learning loop (retrain on cleaned + auto-labeled mix)

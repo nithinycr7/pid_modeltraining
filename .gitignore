@@ -9,6 +9,7 @@ data/sample_renders/
 data/auto_labels/labels/
 data/auto_labels/images/
 data/auto_labels/overlays/
+data/yolo/
 runs/
 
 # Large exploration outputs (regenerable via scripts/explore.py).
