@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="3024" height="2160" viewBox="0 0 3024 2160">
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,0,2160)" d="M0 2151.6H3015.72V-.059814454H0Z"/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip_1)">
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".96" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M-.06-.06H3015.06V2151.06H-.06V-.06"/>
+</g>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".36" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M2951.82 41.04V40.5M2951.22 40.5H2951.82"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".96" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff8000" d="M2592 504H2898"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".24" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M2592 504V504M2592 504V504M2592 504V504"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".24" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#0000ff" d="M2898 504V504"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width="2.82" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#0000ff" d="M2895.18 498.36 2896.02 501.18M2898 504 2906.52 520.98"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".72" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ffff00" d="M2592 504 2574 522M2574 522V513M2574 513H2493M2493 513V495M2493 495H2574M2574 495V486M2574 486 2592 504"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 2160)" font-size="12.292" font-family="IYTRCN+ArialNarrow"><tspan y="-526.98" x="2493 2499.9378 2506.3226 2513.2603 2519.645 2525.64 2528.3394">CAUSTIC</tspan><tspan y="-472.08" x="2493 2499.0003 2505.96 2513.5113 2521.6158 2524.32 2531.2579 2537.6427 2544.5804 2550.965 2556.96 2559.6595">FROM CAUSTIC</tspan><tspan y="-458.16" x="2493 2499.0003 2505.96 2512.3377 2519.2686 2525.6463 2531.64 2538.0247 2544.9625 2547.66 2554.0587 2561.0106 2569.081">TRANSFER PUMP</tspan><tspan y="-513.24" x="2531.22 2536.6192 2542.0184 2547.4176">9821</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 2160)" font-size="10.121" font-family="IYTRCN+ArialNarrow"><tspan y="-500.46" x="2508.66 2515.3646 2519.7718 2524.179 2529.9627 2532.66 2537.9422 2540.16 2545.8626 2548.5599 2553.02 2557.4803 2561.9405">M85D-PID-0009</tspan></text>
+<path transform="matrix(1,0,0,-1,0,2160)" d="M2898 504 2884.44 500.64V507.36L2898 504Z" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".72" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M2898 504 2884.44 500.64M2884.44 507.36 2898 504M2884.44 500.64V507.36"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 2160)" font-size="12.292" font-family="IYTRCN+ArialNarrow"><tspan y="-508.74" x="2673.66 2679.131 2684.6024 2687.2708 2690.4925 2693.161 2700.1199 2706.4818 2709.18 2712.4566 2715.1802 2723.28 2728.643 2734.006 2741.041 2743.74 2747.0167 2749.7403 2755.14 2760.623 2766.1063 2768.7869 2772.0206 2774.7012 2781.0599 2788.0767 2793.4219 2796.1199 2799.4207 2806.38 2813.3419 2816.0399 2819.3165 2822.04 2828.4">50 - NA - M82D - 015 - BD2 -HC - ET</tspan></text>
+</svg>

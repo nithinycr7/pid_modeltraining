@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="3024" height="2160" viewBox="0 0 3024 2160">
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,0,2160)" d="M0 2151.6H3015.72V-.059814454H0Z"/>
+</clipPath>
+</defs>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".96" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff8000" d="M2520 432H2817"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".36" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M2951.82 41.04V40.5M2951.22 40.5H2951.82"/>
+<g clip-path="url(#clip_1)">
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".96" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M-.06-.06H3015.06V2151.06H-.06V-.06"/>
+</g>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".24" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M2817 432V432M2817 432V432M2817 432V432"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".24" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#0000ff" d="M2520 432V432"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width="2.82" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#0000ff" d="M2517.18 426.36 2518.02 429.18M2520 432 2528.52 448.98"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".72" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ffff00" d="M2916 432 2898 450M2898 450V441M2898 441H2817M2817 441V423M2817 423H2898M2898 423V414M2898 414 2916 432"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 2160)" font-size="12.292" font-family="ZZCDHA+ArialNarrow"><tspan y="-454.98" x="2817 2823.9478 2831.461 2838.4088 2845.3565 2851.7513 2858.699 2865.0938 2871.4886 2877.48 2883.8419 2886.54 2889.8409 2895.24 2897.9395 2904.3 2910.703 2917.6588 2925.18">CONDENSATE (5 BARG)</tspan><tspan y="-400.08" x="2817 2823.0003 2830.56 2833.2596 2840.22 2847.7232 2854.661 2861.5987 2867.9835 2874.9212 2881.306 2887.6907 2893.68">TO CONDENSATE</tspan><tspan y="-386.16" x="2817 2823.9959 2831.5572 2836.8814 2842.2056 2848.6483 2855.644 2861.64 2864.3394 2871.9 2878.8619 2881.5599 2888.5218 2895.4837 2902.4456">COLLECTION DRUM</tspan><tspan y="-441.24" x="2855.22 2860.6192 2866.0184 2871.4176">9822</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 2160)" font-size="10.121" font-family="ZZCDHA+ArialNarrow"><tspan y="-428.46" x="2832.66 2839.3646 2843.7718 2848.179 2853.9627 2856.66 2861.9422 2864.16 2869.8626 2872.5599 2877.02 2881.4803 2885.9405">M85D-PID-0009</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 2160)" font-size="12.292" font-family="ZZCDHA+ArialNarrow"><tspan y="-436.74" x="2610.84 2616.2652 2621.6903 2627.1153 2629.7379 2633.04 2635.7396 2642.7 2648.188 2650.8736 2654.1124 2656.7979 2664.9 2670.263 2675.626 2682.661 2685.3599 2688.6365 2691.36 2696.7598 2702.243 2707.726 2710.4068 2713.6405 2716.321 2722.6798 2729.0416 2734.4398 2737.1634 2740.44 2746.7999">200 - C5 - M81D - 201 - BB3 -PP</tspan></text>
+<path transform="matrix(1,0,0,-1,0,2160)" d="M2817 432 2803.44 428.64V435.36L2817 432Z" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".72" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M2817 432 2803.44 428.64M2803.44 435.36 2817 432M2803.44 428.64V435.36"/>
+</svg>

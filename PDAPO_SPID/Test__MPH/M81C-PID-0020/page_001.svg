@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="3024" height="2160" viewBox="0 0 3024 2160">
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,0,2160)" d="M0 2151.6H3015.72V-.059814454H0Z"/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip_1)">
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".96" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M-.06-.06H3015.06V2151.06H-.06V-.06"/>
+</g>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".36" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M2951.82 41.04V40.5M2951.22 40.5H2951.82"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".72" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ffff00" d="M2736 684 2718 702M2718 702V693M2718 693H2637M2637 693V675M2637 675H2718M2718 675V666M2718 666 2736 684"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 2160)" font-size="12.292" font-family="WWZFVN+ArialNarrow"><tspan y="-693.24" x="2675.22 2680.6192 2686.0184 2691.4176">9596</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 2160)" font-size="10.121" font-family="WWZFVN+ArialNarrow"><tspan y="-680.46" x="2652.9 2659.5987 2663.9998 2668.401 2673.7232 2676.42 2681.7022 2683.92 2689.6226 2692.3199 2696.78 2701.2403 2705.7005">M90A-PID-0015</tspan></text>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width="2.82" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#008080" d="M2736 684H2880"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".24" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M2736 684V684M2736 684V684M2736 684V684"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".24" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#0000ff" d="M2880 684V684"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width="2.82" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#0000ff" d="M2877.18 678.36 2878.02 681.18M2880 684 2888.52 700.98"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 2160)" font-size="12.292" font-family="WWZFVN+ArialNarrow"><tspan y="-688.74" x="2748.12 2750.8319 2753.5435 2756.808 2759.5198 2766.4803 2773.4422 2780.404 2786.4002 2789.1158 2792.3846 2795.1 2803.2003 2808.5633 2813.9263 2820.9613 2823.6602 2826.9368 2829.6605 2835.06 2840.5313 2846.0025 2848.671 2851.8927 2854.561 2861.52">  - CHUT - M81C - 010 - CS</tspan></text>
+</svg>

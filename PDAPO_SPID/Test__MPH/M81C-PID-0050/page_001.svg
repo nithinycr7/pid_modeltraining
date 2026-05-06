@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="3024" height="2160" viewBox="0 0 3024 2160">
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,0,2160)" d="M0 2151.6H3015.72V-.059814454H0Z"/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip_1)">
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".96" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M-.06-.06H3015.06V2151.06H-.06V-.06"/>
+</g>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".36" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M2951.82 41.04V40.5M2951.22 40.5H2951.82"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".72" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ffff00" d="M2556 432 2538 450M2538 450V441M2538 441H2457M2457 441V423M2457 423H2538M2538 423V414M2538 414 2556 432"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 2160)" font-size="12.292" font-family="XPBZEE+ArialNarrow"><tspan y="-441.24" x="2495.22 2500.6192 2506.0184 2511.4176">4484</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 2160)" font-size="10.121" font-family="XPBZEE+ArialNarrow"><tspan y="-428.46" x="2472.66 2479.3646 2483.7718 2488.179 2493.9627 2496.66 2501.9422 2504.16 2509.8626 2512.5599 2517.02 2521.4803 2525.9405">M85C-PID-0014</tspan></text>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".96" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff8000" d="M2556 432H2880"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".24" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M2556 432V432M2556 432V432M2556 432V432"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".24" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#0000ff" d="M2880 432V432"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width="2.82" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#0000ff" d="M2877.18 426.36 2878.02 429.18M2880 432 2888.52 448.98"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 2160)" font-size="12.292" font-family="XPBZEE+ArialNarrow"><tspan y="-436.74" x="2666.04 2671.5113 2676.9825 2679.651 2682.8726 2685.541 2694.6 2701.562 2704.26 2707.5367 2710.2603 2718.36 2723.7232 2729.0863 2736.121 2738.82 2742.0968 2744.8204 2750.22 2755.7032 2761.1864 2763.867 2767.1007 2769.7813 2776.14 2782.5018">50 - WD - M81C - 119 - BA1</tspan></text>
+<path transform="matrix(1,0,0,-1,0,2160)" d="M2880 432 2866.44 428.64V435.36L2880 432Z" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".72" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M2880 432 2866.44 428.64M2866.44 435.36 2880 432M2866.44 428.64V435.36"/>
+</svg>

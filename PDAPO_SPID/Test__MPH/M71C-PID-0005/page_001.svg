@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="3024" height="2160" viewBox="0 0 3024 2160">
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,0,2160)" d="M0 2151.6H3015.72V-.059814454H0Z"/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip_1)">
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".96" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M-.06-.06H3015.06V2151.06H-.06V-.06"/>
+</g>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".36" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M2951.82 41.04V40.5M2951.22 40.5H2951.82"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".72" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ffff00" d="M2628 468 2610 486M2610 486V477M2610 477H2529M2529 477V459M2529 459H2610M2610 459V450M2610 450 2628 468"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 2160)" font-size="12.292" font-family="UJNXON+ArialNarrow"><tspan y="-477.24" x="2567.22 2572.6192 2578.0184 2583.4176">9135</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 2160)" font-size="10.121" font-family="UJNXON+ArialNarrow"><tspan y="-464.46" x="2547.54 2554.2518 2558.6658 2563.0799 2565.78 2571.0623 2573.28 2579.0428 2581.74 2586.1802 2590.6204 2595.0606">M02-PID-0015</tspan></text>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".96" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff8000" d="M2628 468H2862"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".24" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M2628 468V468M2628 468V468M2628 468V468"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".24" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#0000ff" d="M2862 468V468"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width="2.82" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#0000ff" d="M2859.18 462.36 2860.02 465.18M2862 468 2870.52 484.98"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 2160)" font-size="12.292" font-family="UJNXON+ArialNarrow"><tspan y="-472.74" x="2670.24 2675.665 2681.09 2686.5152 2689.1378 2692.44 2695.1395 2704.2 2713.26 2716.02 2719.2967 2722.0203 2730.12 2735.5843 2741.0484 2743.71 2746.9246 2749.5863 2755.0504 2760.5145 2765.9786 2768.6402 2771.8548 2774.5164 2780.8802 2787.3018">200 - WW - M02 - 071 - BB1</tspan></text>
+</svg>

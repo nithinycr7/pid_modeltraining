@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="3024" height="2160" viewBox="0 0 3024 2160">
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,0,2160)" d="M0 2151.6H3015.72V-.059814454H0Z"/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip_1)">
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".96" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M-.06-.06H3015.06V2151.06H-.06V-.06"/>
+</g>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".36" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M2951.82 41.04V40.5M2951.22 40.5H2951.82"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".72" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#9c9c9c" d="M107.82 175.5V40.5M791.82 175.5V40.5M836.82 175.5V40.5M881.82 175.5V40.5M1079.82 175.5V40.5M944.82 175.5V40.5M989.82 175.5V40.5M1034.82 175.5V40.5M2042.82 175.5V40.5M1997.82 175.5V40.5M1952.82 175.5V40.5M1889.82 175.5V40.5M1844.82 175.5V40.5M1799.82 175.5V40.5M1115.82 175.5V40.5M71.82 148.5H2087.82M71.82 130.5H2087.82M71.82 112.5H2087.82M71.82 94.5H2087.82M71.82 76.5H2087.82M71.82 58.5H2087.82M358.92 40.5V13.5M646.02 40.5V13.5M933.12 40.5V13.5M1220.22 40.5V13.5M1507.32 40.5V13.5M1794.42 40.5V13.5"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".36" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M76.32 40.5H71.82M71.82 40.5V45"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".96" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff8000" d="M2592 418.5H2889"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".24" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#0000ff" d="M2889 418.5V418.5"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width="2.82" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#0000ff" d="M2886.18 412.86 2887.02 415.68M2889 418.5 2897.52 435.48"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".24" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#0000ff" d="M2592 418.5V418.5"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width="2.82" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#0000ff" d="M2589.18 412.86 2590.02 415.68M2592 418.5 2600.52 435.48"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".72" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ffff00" d="M2592 418.5 2574 436.5M2574 436.5V427.5M2574 427.5H2493M2493 427.5V409.5M2493 409.5H2574M2574 409.5V400.5M2574 400.5 2592 418.5"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 2160)" font-size="12.292" font-family="NOZSKB+ArialNarrow"><tspan y="-427.74" x="2531.22 2536.6192 2542.0184 2547.4176">9864</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 2160)" font-size="10.121" font-family="NOZSKB+ArialNarrow"><tspan y="-414.96" x="2509.08 2515.8358 2520.294 2524.7523 2529.6658 2532.2718 2537.651 2539.8016 2545.5 2548.131 2552.6143 2557.0975 2561.5806">M85F-PID-0014</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 2160)" font-size="12.292" font-family="NOZSKB+ArialNarrow"><tspan y="-423.24" x="2660.7 2666.125 2671.55 2676.975 2679.5977 2682.9 2685.5994 2691.96 2698.3218 2701.02 2704.2967 2707.0203 2715.12 2720.5885 2726.0567 2732.078 2734.7435 2737.9622 2740.6278 2746.096 2751.5643 2757.0325 2759.698 2762.9168 2765.5823 2771.9403 2778.902">100 - PA - M82F - 002 - BD2</tspan></text>
+<path transform="matrix(1,0,0,-1,0,2160)" d="M2889 418.5 2875.44 415.14V421.86L2889 418.5Z" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".72" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M2889 418.5 2875.44 415.14M2875.44 421.86 2889 418.5M2875.44 415.14V421.86"/>
+</svg>

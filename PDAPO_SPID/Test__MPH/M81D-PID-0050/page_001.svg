@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="3024" height="2160" viewBox="0 0 3024 2160">
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,0,2160)" d="M0 2151.6H3015.72V-.059814454H0Z"/>
+</clipPath>
+</defs>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".96" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff8000" d="M2583 432H2844"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".36" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M2951.82 41.04V40.5M2951.22 40.5H2951.82"/>
+<g clip-path="url(#clip_1)">
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".96" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M-.06-.06H3015.06V2151.06H-.06V-.06"/>
+</g>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".24" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M2583 432V432M2583 432V432M2583 432V432"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".24" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#0000ff" d="M2844 432V432"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width="2.82" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#0000ff" d="M2841.18 426.36 2842.02 429.18M2844 432 2852.52 448.98"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".72" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ffff00" d="M2583 432 2565 450M2565 450V441M2565 441H2484M2484 441V423M2484 423H2565M2565 423V414M2565 414 2583 432"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 2160)" font-size="12.292" font-family="ALTMFH+ArialNarrow"><tspan y="-454.98" x="2484 2490.3997 2497.918 2503.92 2510.2818 2516.6436 2522.04 2528.4019 2531.1 2540.1602 2546.58 2552.5804 2558.9403">POTABLE WATER</tspan><tspan y="-400.08" x="2484 2490.0003 2496.96 2504.5113 2512.6158 2515.32 2521.682 2524.3802 2530.742 2537.1038 2539.8 2546.7459 2553.1387 2560.0845">FROM PIPE RACK</tspan><tspan y="-441.24" x="2522.22 2527.6192 2533.0184 2538.4176">9810</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 2160)" font-size="10.121" font-family="ALTMFH+ArialNarrow"><tspan y="-428.46" x="2499.66 2506.3646 2510.7718 2515.179 2520.9627 2523.66 2528.9422 2531.16 2536.8626 2539.5599 2544.02 2548.4803 2552.9405">M85D-PID-0009</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 2160)" font-size="12.292" font-family="ALTMFH+ArialNarrow"><tspan y="-436.74" x="2634.54 2640.0113 2645.4825 2648.151 2651.3726 2654.041 2663.1 2670.062 2672.76 2676.0367 2678.7603 2686.86 2692.2232 2697.5863 2704.621 2707.32 2710.5968 2713.3204 2718.72 2724.2032 2729.6864 2732.367 2735.6007 2738.2813 2744.64 2751.0018">50 - WD - M81D - 119 - BA1</tspan></text>
+<path transform="matrix(1,0,0,-1,0,2160)" d="M2844 432 2830.44 428.64V435.36L2844 432Z" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".72" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M2844 432 2830.44 428.64M2830.44 435.36 2844 432M2830.44 428.64V435.36"/>
+</svg>

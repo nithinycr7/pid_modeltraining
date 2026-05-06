@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="3024" height="2160" viewBox="0 0 3024 2160">
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,0,2160)" d="M0 2151.6H3015.72V-.059814454H0Z"/>
+</clipPath>
+</defs>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".96" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff8000" d="M2619 396H2916"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".36" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M2951.82 41.04V40.5M2951.22 40.5H2951.82"/>
+<g clip-path="url(#clip_1)">
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".96" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M-.06-.06H3015.06V2151.06H-.06V-.06"/>
+</g>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".24" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M2619 396V396M2619 396V396M2619 396V396"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".24" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#0000ff" d="M2916 396V396"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width="2.82" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#0000ff" d="M2913.18 390.36 2914.02 393.18M2916 396 2924.52 412.98"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".72" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ffff00" d="M2619 396 2601 414M2601 414V405M2601 405H2520M2520 405V387M2520 387H2601M2601 387V378M2601 378 2619 396"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 2160)" font-size="12.292" font-family="GQZZEI+ArialNarrow"><tspan y="-418.98" x="2520 2526.0003 2532.96 2539.3218 2544.72 2547.4195 2554.98 2557.6795">FUEL OIL</tspan><tspan y="-364.08" x="2520 2526.0003 2532.96 2540.5113 2548.6158 2551.32 2558.254 2564.6346 2571.0152 2577.949 2584.3297">FROM HEADER</tspan><tspan y="-405.24" x="2558.22 2563.6192 2569.0184 2574.4176">9816</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 2160)" font-size="10.121" font-family="GQZZEI+ArialNarrow"><tspan y="-392.46" x="2535.66 2542.3646 2546.7718 2551.179 2556.9627 2559.66 2564.9422 2567.16 2572.8626 2575.5599 2580.02 2584.4803 2588.9405">M85D-PID-0009</tspan></text>
+<path transform="matrix(1,0,0,-1,0,2160)" d="M2916 396 2902.44 392.64V399.36L2916 396Z" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".72" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M2916 396 2902.44 392.64M2902.44 399.36 2916 396M2902.44 392.64V399.36"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 2160)" font-size="12.292" font-family="GQZZEI+ArialNarrow"><tspan y="-400.74" x="2671.14 2676.565 2681.99 2687.415 2690.0377 2693.3399 2696.0125 2702.0408 2709.5999 2712.3155 2715.5843 2718.2999 2726.4 2731.763 2737.126 2744.161 2746.8599 2750.1365 2752.86 2758.2598 2763.731 2769.2022 2771.8707 2775.0924 2777.7608 2784.1199 2790.4818 2795.88 2798.6336 2801.9403 2808.9 2815.8619 2818.5599 2821.8365 2824.56 2830.92">100 - FO - M81D - 042 - BB3 -HC - ST</tspan></text>
+</svg>

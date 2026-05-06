@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="3024" height="2160" viewBox="0 0 3024 2160">
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,0,2160)" d="M0 2151.6H3015.72V-.059814454H0Z"/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip_1)">
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".96" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M-.06-.06H3015.06V2151.06H-.06V-.06"/>
+</g>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".36" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M2951.82 41.04V40.5M2951.22 40.5H2951.82"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".96" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#ff8000" d="M2583 396H2880"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".24" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#0000ff" d="M2583 396V396"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width="2.82" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#0000ff" d="M2580.18 390.36 2581.02 393.18M2583 396 2591.52 412.98"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".24" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#0000ff" d="M2880 396V396"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width="2.82" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#0000ff" d="M2877.18 390.36 2878.02 393.18M2880 396 2888.52 412.98"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".72" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M2583 396 2565 414M2565 414V405M2565 405H2484M2484 405V387M2484 387H2565M2565 387V378M2565 378 2583 396"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 2160)" font-size="12.292" font-family="MULBZV+ArialNarrow"><tspan y="-405.24" x="2522.22 2527.6192 2533.0184 2538.4176">9590</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 2160)" font-size="10.121" font-family="MULBZV+ArialNarrow"><tspan y="-392.46" x="2499.66 2506.3646 2510.7718 2515.179 2520.9627 2523.66 2528.9422 2531.16 2536.8626 2539.5599 2544.02 2548.4803 2552.9405">M85C-PID-0014</tspan></text>
+<path transform="matrix(1,0,0,-1,0,2160)" d="M2880 396 2866.44 392.64V399.36L2880 396Z" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,0,2160)" stroke-width=".72" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M2880 396 2866.44 392.64M2866.44 399.36 2880 396M2866.44 392.64V399.36"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 2160)" font-size="12.292" font-family="MULBZV+ArialNarrow"><tspan y="-400.74" x="2660.22 2665.645 2671.07 2676.495 2679.1177 2682.42 2685.1195 2691.48 2697.8419 2700.54 2703.8167 2706.5404 2714.6402 2720.0694 2725.4986 2732.4603 2735.1358 2738.3646 2741.04 2746.5184 2751.9967 2757.4749 2760.1505 2763.3792 2766.0548 2772.4202 2779.382">100 - PA - M81C - 002 - BD2</tspan></text>
+</svg>
