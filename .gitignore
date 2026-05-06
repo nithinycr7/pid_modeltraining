@@ -6,7 +6,9 @@ PDAPO_SPID.zip
 data/images/
 data/labels/
 data/sample_renders/
-data/auto_labels/
+data/auto_labels/labels/
+data/auto_labels/images/
+data/auto_labels/overlays/
 runs/
 
 # Large exploration outputs (regenerable via scripts/explore.py).

@@ -133,7 +133,12 @@ YOLO('yolov8m.pt').train(data='configs/pid.yaml', epochs=100, imgsz=1280, batch=
 - [x] Run corpus exploration (stats, text categories, tag patterns)
 - [x] Sample rendering with white background
 - [x] Lock Tier-1 taxonomy
-- [ ] Auto-label bootstrap (Notebook 02)
+- [x] Auto-label bootstrap from SVG text (Notebook 02 + `scripts/auto_label.py`)
+  - Instrument bubbles via ISA function-code matching, paired with the
+    loop-number text directly below.
+  - Equipment via short, well-formed equipment tags
+    (`P-415`, `1011-VES-5003`).
+  - Valves not yet auto-labeled — left to the human reviewer.
 - [ ] Full-corpus rasterization (Notebook 03)
 - [ ] Human cleanup of ~50 seed sheets in Label Studio
 - [ ] First YOLO training run on Colab (Notebook 04)

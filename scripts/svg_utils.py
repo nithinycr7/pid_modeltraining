@@ -136,18 +136,68 @@ def iter_svgs(root: Path) -> Iterator[Path]:
 # to see what kinds of strings appear and at what scale.
 # ---------------------------------------------------------------------------
 
-# Instrument tag, ISA-style: 2-4 capital letters, optional dash, digits,
-# optional A/B/C suffix. Examples: PI-101, FIC-2034A, TT 305, LAH-12B.
-INSTRUMENT_RE = re.compile(r"\b([A-Z]{2,4})[\s\-_]?(\d{2,5})([A-Z]?)\b")
+# Instrument tag, ISA-style. Two patterns occur in this corpus:
+#   (a) Combined:  PI-101, FIC2034A, TT305         (function + number in
+#                                                   one string)
+#   (b) Split:     "ZSC" on one line, "0003" below (function code in its
+#                                                   own text node)
+# We match either, but always anchored to the WHOLE string to avoid
+# matching substrings of long line tags like "1011-EN-PID-M-SR-0001".
+INSTRUMENT_COMBINED_RE = re.compile(r"^([A-Z]{2,4})[\s\-_]?(\d{2,5})([A-Z]?)$")
+INSTRUMENT_FUNCTION_RE = re.compile(r"^[A-Z]{2,4}$")
 
-# Equipment tag: single letter prefix (P pump, V vessel, E exchanger,
-# C compressor, T tank, R reactor, K compressor, F filter), dash, digits,
-# optional A/B suffix. Example: P-101A, V-205.
-EQUIPMENT_RE = re.compile(r"\b([PVECTRKFHD])-(\d{2,5})([A-Z]?)\b")
+# Equipment tag. Two forms occur in this corpus:
+#   "P-415"          plain
+#   "1011-P-415"     with a loop / system prefix
+#   "VES-5003"       multi-letter equipment code
+#   "1011-VES-5003"  with prefix + multi-letter code
+# We anchor the regex to the WHOLE string so longer line specs like
+# "1011-P-415-50-6CB2B01-N" are rejected.
+EQUIPMENT_RE = re.compile(
+    r"^(?:\d{2,5}-)?([A-Z]{1,4})-(\d{2,5})([A-Z]?)$"
+)
+
+# Strings that look like ISA codes but aren't instruments. Drawn from
+# inspection of the most-frequent short alpha strings in this corpus.
+INSTRUMENT_STOPWORDS = frozenset(
+    {
+        "NOTE", "NONE", "NC", "NO", "MIN", "MAX", "HOLD", "STOP", "SEAL",
+        "INST", "XXX", "MCC", "VFD", "UCP", "FOB", "MPR", "MW", "PP",
+        "BL", "RS", "FL", "FO", "BF", "LO", "AG", "UG", "SJ", "NNF",
+        "HC", "TP", "DRG", "OFF", "ON", "TYP", "REF", "REV", "PIPE",
+        "AT", "BY", "OR", "AND", "TO", "OF", "IS", "IN", "ON", "UP",
+        "DN", "SP",
+    }
+)
+
+# Allowed first letters of an ISA function code (process variable).
+ISA_PROCESS_VARS = frozenset("ABCDEFGHIJKLMNOPQRSTUVWXYZ") - frozenset({"O"})
 
 # Line tag: digits-letters-digits-…, often pipe class, size, fluid code.
 # Example: 6"-P-1011-1A1A-N. We just look for an inch-quoted size.
 LINE_SIZE_RE = re.compile(r"\b(\d{1,3})\s*\"")
+
+
+def is_instrument_function(s: str) -> bool:
+    """A bare ISA function code (e.g. 'PI', 'ZSC', 'PSV')."""
+    s = s.strip()
+    if not INSTRUMENT_FUNCTION_RE.match(s):
+        return False
+    if s in INSTRUMENT_STOPWORDS:
+        return False
+    if s[0] not in ISA_PROCESS_VARS:
+        return False
+    return True
+
+
+def is_instrument_combined(s: str) -> bool:
+    """A combined function+number tag (e.g. 'PI-101')."""
+    m = INSTRUMENT_COMBINED_RE.match(s.strip())
+    if not m:
+        return False
+    if m.group(1) in INSTRUMENT_STOPWORDS:
+        return False
+    return True
 
 
 def classify_text(s: str) -> str:
@@ -155,10 +205,12 @@ def classify_text(s: str) -> str:
     s = s.strip()
     if not s:
         return "empty"
-    if EQUIPMENT_RE.search(s):
+    if EQUIPMENT_RE.match(s):
         return "equipment_tag"
-    if INSTRUMENT_RE.search(s):
+    if is_instrument_combined(s):
         return "instrument_tag"
+    if is_instrument_function(s):
+        return "instrument_function"
     if LINE_SIZE_RE.search(s):
         return "line_tag"
     if s.isdigit():

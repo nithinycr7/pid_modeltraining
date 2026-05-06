@@ -1,0 +1,12 @@
+Auto-label summary across 966 sheets
+
+class breakdown:
+  0  instrument_bubble  21265
+  5  pump               36
+  6  vessel             99
+
+total labels: 21400
+sheets with >=1 label : 699
+sheets with >=10 labels: 593
+median labels/sheet (non-empty): 25
+max    labels/sheet           : 237
