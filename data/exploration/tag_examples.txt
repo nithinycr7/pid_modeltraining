@@ -1,0 +1,116 @@
+## INSTRUMENT (up to 50 unique matches)
+  AI1011
+  CMP-302
+  DGR-101
+  DGR-102
+  DN 15
+  DN50
+  DRG 0000
+  FC1011
+  FC350
+  FLT-306
+  GF-479
+  GF-490
+  GTN-302
+  MCC-305A
+  MCC-305B
+  MP-5004
+  MTR-305A
+  MTR-305B
+  PDA001
+  PDIT01
+  PIPE 45
+  PIT01
+  PIT02
+  PIT03
+  PIT04
+  RF-103
+  RF-104
+  RF-123
+  RF-692
+  SDV01
+  SDV02
+  SDV03
+  SP 175
+  SP 60
+  SP 65
+  SP 75
+  SP 78
+  SR-0001
+  SR-0002
+  SR-0005
+  SR-0006
+  SR-0008
+  TW01
+  TW02
+  TW03
+  UCP1011
+  VES-301
+  VES-5003
+  VSD-305
+  XXX0000
+
+## EQUIPMENT (up to 50 unique matches)
+  P-107
+  P-131
+  P-2502G
+  P-414
+  P-415
+  P-5058C
+  P-5058D
+  P-5228
+  V-102
+  V-103
+  V-104
+  V-106
+  V-107
+  V-108
+  V-109
+  V-122
+  V-123
+  V-128
+  V-130
+  V-132
+  V-134
+  V-137
+  V-160
+  V-308
+  V-309
+  V-323
+  V-345
+  V-401
+  V-402
+  V-403
+  V-405
+  V-406
+  V-412
+  V-440
+  V-501
+  V-502
+  V-528
+  V-605
+  V-608
+  V-614
+  V-616
+  V-617
+  V-628
+  V-702
+  V-703
+  V-714
+  V-718
+  V-719
+  V-720
+  V-802
+
+## LINE_SIZE (up to 50 unique matches)
+  1"
+  10"
+  2"
+  20"
+  24"
+  4"
+  401"
+  402"
+  403"
+  6"
+

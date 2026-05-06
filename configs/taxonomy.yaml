@@ -1,0 +1,31 @@
+# Tier-1 P&ID class list. Single source of truth for what the model
+# is trained to detect. Order matters — the index becomes the YOLO class id.
+#
+# When we expand to Tier 2, ADD classes at the end (don't reorder), so
+# existing labels stay valid.
+
+classes:
+  - id: 0
+    name: instrument_bubble
+    description: Any circle with letters (PI, FI, TIC, FT, PT, ...).
+  - id: 1
+    name: control_valve
+    description: Valve body with an actuator/diaphragm symbol on top.
+  - id: 2
+    name: manual_valve
+    description: Gate / globe / ball / butterfly without an actuator.
+  - id: 3
+    name: check_valve
+    description: One-way / non-return valve.
+  - id: 4
+    name: safety_valve
+    description: Pressure relief / safety valve (PSV / PRV).
+  - id: 5
+    name: pump
+    description: Centrifugal, positive-displacement, etc. — lumped for Tier 1.
+  - id: 6
+    name: vessel
+    description: Tanks, drums, columns, reactors — lumped for Tier 1.
+  - id: 7
+    name: heat_exchanger
+    description: Shell-and-tube, plate, air cooler — lumped for Tier 1.

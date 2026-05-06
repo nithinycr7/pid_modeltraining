@@ -1,0 +1,24 @@
+# Raw / extracted data — too large for git, use Drive/LFS instead
+PDAPO_SPID/
+PDAPO_SPID.zip
+
+# Generated artifacts
+data/images/
+data/labels/
+data/sample_renders/
+data/auto_labels/
+runs/
+
+# Large exploration outputs (regenerable via scripts/explore.py).
+# We keep the small summary files in git; the full text corpus is too big.
+data/exploration/text_corpus.csv
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+.DS_Store
